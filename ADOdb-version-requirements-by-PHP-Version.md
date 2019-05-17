@@ -1,10 +1,18 @@
-PHP Version | Requires ADOdb Version |Verified | Download URL
---|--|--|--
-7x | 5.20.0+ |Yes|https://github.com/ADOdb/ADOdb
-5.4+ | 5.10+ |Yes|https://github.com/ADOdb/ADOdb
-5.3+ | Current 5.01beta+ |Yes|https://github.com/ADOdb/ADOdb
-5.3+| Legacy 4.94+ |Yes|https://sourceforge.net/projects/adodb
-Earlier Versions | 4.80+ or 4.90+ via BASE documentation |No|https://sourceforge.net/projects/adodb
+<table>
+<tr>
+<th>PHP Version</th><th>Requires ADOdb Version</th><th>Verified</th><th>Download from</th>
+</tr><tr>
+<td>7x</td><td>5.20.0+</td><td>Yes</td><td rowspan="3"><a href="https://github.com/ADOdb/ADOdb">Github</a></td>
+</tr><tr>
+<td>5.4+</td><td>5.10+</td><td>Yes</td>
+</tr><tr>
+<td rowspan="2">5.3+</td><td>Current 5.01beta+</td><td>Yes</td>
+</tr><tr>
+<td>Legacy 4.94+</td><td>Yes</td><td rowspan="2"><a href="https://sourceforge.net/projects/adodb">SourceForge</a></td>
+</tr><tr>
+<td>Earlier Versions</td><td>4.80+ or 4.90+ via BASE documentation</td><td>No</td>
+</tr>
+</table>
 
 ***
 Current ADOdb development & code is on [GitHub](https://github.com/ADOdb/ADOdb)  
