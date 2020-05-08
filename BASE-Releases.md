@@ -1,4 +1,4 @@
-<table>
+<table width="100%">
 <tr>
 <th>Version</th>
 <th>Release Date</th>
@@ -52,9 +52,42 @@
 <td>1.2.2 (cindy)</td><td>2006-01-12</td>
 </tr>
 <tr>
+<td>1.2.1 (kris)</td><td>2005-10-30</td>
 </tr>
 <tr>
+<td>1.2.0 (betty)</td><td>2005-10-09</td>
 </tr>
 <tr>
+<td>1.1.4 (cheryl)</td><td>2005-08-08</td>
+</tr>
+<tr>
+<td>1.1.3 (lynn)</td><td>2005-06-13</td>
+</tr>
+<tr>
+<td>1.1.2 (zora)</td><td>2005-04-08</td>
+</tr>
+<tr>
+<td>1.1.0 (elizabeth)</td><td>2005-04-03</td>
+</tr>
+<tr>
+<td>1.0.2 (racquel)</td><td>2005-02-13</td>
+</tr>
+<tr>
+<td>1.0.1 (michelle)</td><td>2005-01-17</td>
+</tr>
+<tr>
+<td>1.0.0 (denise)</td><td>2004-11-21</td>
+</tr>
+<tr>
+<td>0.9.9 (brenna)</td><td>2004-10-28</td>
+</tr>
+<tr>
+<td>0.9.8 (dhara)</td><td>2004-10-14</td>
+</tr>
+<tr>
+<td>0.9.7.1 (Francis)</td><td>2004-09-04</td>
+</tr>
+<tr>
+<td>0.9.7 (Initial Release)</td><td>2004-09-01</td>
 </tr>
 </table>
