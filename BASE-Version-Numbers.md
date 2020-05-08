@@ -33,7 +33,8 @@
 <td>1.3.8 (jodie)</td><td>2007-07-08</td>
 </tr>
 <tr>
-<td>1.3.7</td><td colspna="2">Missing</td>
+<td>1.3.7</td><td>Missing</td>
+<td>Unknown</td>
 <tr>
 <tr>
 <td>1.3.6 (louise)</td><td>2007-05-13</td>
@@ -43,7 +44,8 @@
 <td>1.3.5 (marie)</td><td>2007-02-19</td>
 </tr>
 <tr>
-<td>1.2.8 - 1.3.4</td><td colspan="2">Missing</td>
+<td>1.2.8 - 1.3.4</td><td>Missing</td>
+<td>Unknown</td>
 </tr>
 <tr>
 <td>1.2.7 (karen)</td><td>2006-11-17</td>
