@@ -6,7 +6,7 @@
 </tr><tr>
 <td>5.3+</td><td>5.10+</td><td>Yes</td>
 </tr><tr>
-<td rowspan="2">5.2x</td><td>Current 5.01beta+</td><td>No</td>
+<td rowspan="2">5.2x</td><td>Current 5.01beta+</td><td>Yes</td>
 </tr><tr>
 <td>Legacy 4.94+</td><td>No</td><td rowspan="2"><a href="https://sourceforge.net/projects/adodb">SourceForge</a></td>
 </tr><tr>
