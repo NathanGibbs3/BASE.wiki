@@ -2,11 +2,13 @@
 <tr>
 <th>Version</th>
 <th>Release Date</th>
+<th>Purpose</th>
 <th>Maintainer</th>
 </tr>
 <tr>
 <td>1.4.5 (lilias)</td><td>2009-11-03</td>
-<td rowspan="20">Kevin Johnson</td>
+<td rowspan="9">Official Release</td>
+<td rowspan="32">Kevin Johnson</td>
 </tr>
 <td>1.4.4 (dawn)</td><td>2009-07-24</td>
 <tr>
@@ -31,13 +33,21 @@
 <td>1.3.8 (jodie)</td><td>2007-07-08</td>
 </tr>
 <tr>
+<td>1.3.7</td><td colspna="2">Missing</td>
+<tr>
+<tr>
 <td>1.3.6 (louise)</td><td>2007-05-13</td>
+<td rowspan="2">Official Release</td>
 </tr>
 <tr>
 <td>1.3.5 (marie)</td><td>2007-02-19</td>
 </tr>
 <tr>
+<td>1.2.8 - 1.3.4</td><td colspan="2">Missing</td>
+</tr>
+<tr>
 <td>1.2.7 (karen)</td><td>2006-11-17</td>
+<td rowspan="18">Official Release</td>
 </tr>
 <tr>
 <td>1.2.6 (christine)</td><td>2006-07-23</td>
@@ -89,5 +99,10 @@
 </tr>
 <tr>
 <td>0.9.7 (Initial Release)</td><td>2004-09-01</td>
+</tr>
+<tr>
+<td>0.0.0 (Joette)</td><td>2019-06-02</td>
+<td>Reserved for PHPUnit Testing</td>
+<td>Nathan Gibbs</td>
 </tr>
 </table>
