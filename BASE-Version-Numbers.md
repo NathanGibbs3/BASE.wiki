@@ -8,7 +8,7 @@
 <tr>
 <td>1.4.5 (lilias)</td><td>2009-11-03</td>
 <td rowspan="9">Official Release</td>
-<td rowspan="32">Kevin Johnson</td>
+<td rowspan="36">Kevin Johnson</td>
 </tr>
 <td>1.4.4 (dawn)</td><td>2009-07-24</td>
 <tr>
@@ -49,7 +49,7 @@
 </tr>
 <tr>
 <td>1.2.7 (karen)</td><td>2006-11-17</td>
-<td rowspan="18">Official Release</td>
+<td rowspan="4">Official Release</td>
 </tr>
 <tr>
 <td>1.2.6 (christine)</td><td>2006-07-23</td>
@@ -61,7 +61,12 @@
 <td>1.2.4 (melissa)</td><td>2006-03-19</td>
 </tr>
 <tr>
+<td>1.2.3</td><td>Missing</td>
+<td>Unknown</td>
+<tr>
+<tr>
 <td>1.2.2 (cindy)</td><td>2006-01-12</td>
+<td rowspan="6">Official Release</td>
 </tr>
 <tr>
 <td>1.2.1 (kris)</td><td>2005-10-30</td>
@@ -79,7 +84,12 @@
 <td>1.1.2 (zora)</td><td>2005-04-08</td>
 </tr>
 <tr>
+<td>1.1.1</td><td>Missing</td>
+<td>Unknown</td>
+<tr>
+<tr>
 <td>1.1.0 (elizabeth)</td><td>2005-04-03</td>
+<td rowspan="8">Official Release</td>
 </tr>
 <tr>
 <td>1.0.2 (racquel)</td><td>2005-02-13</td>
