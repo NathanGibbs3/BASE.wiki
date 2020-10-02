@@ -6,5 +6,5 @@ This repo is a continuation of the excellent work done by [@secureideas](https:/
 https://sourceforge.net/projects/secureideas
 
 ---
-* [BASE Project Team](https://github.com/NathanGibbs3/BASE/wiki/Project-Team)
+* [Project Team](https://github.com/NathanGibbs3/BASE/wiki/Project-Team)
 * [Contributors](https://github.com/NathanGibbs3/BASE/wiki/Contributor-Recognition)
