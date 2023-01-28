@@ -6,7 +6,7 @@
 </tr><tr>
 <td>7.0+</td><td>5.20.0+</td><td>Yes</td>
 </tr><tr>
-<td>5.3+</td><td>5.10+</td><td>Yes</td>
+<td>5.3+</td><td>5.10+ to 5.21.4</td><td>Yes</td>
 </tr><tr>
 <td rowspan="2">5.2x</td><td>Current 5.01beta+</td><td>Yes</td>
 </tr><tr>
