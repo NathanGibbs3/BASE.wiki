@@ -1,5 +1,5 @@
 # Thank You to our Project Contributors!:smile:
 Name | Contributed
 -|-
-[@FalcoGer](https://github.com/FalcoGer)|[UI Bug Report][(https://github.com/NathanGibbs3/BASE/issues/57)]
+[@FalcoGer](https://github.com/FalcoGer)|[UI Bug Report](https://github.com/NathanGibbs3/BASE/issues/57)
 [@mestelle](https://github.com/mesteele)|Bug finding Ninja :ninja: Issues [#143](https://github.com/NathanGibbs3/BASE/issues/143) [#145](https://github.com/NathanGibbs3/BASE/issues/145)
