@@ -2,9 +2,9 @@
 <tr>
 <th>PHP Version</th><th>Requires ADOdb Version</th><th>Recommended ADODB Version</th><th>Verified</th><th>Download from</th>
 </tr><tr>
-<td>8.1+</td><td>5.21.4+</td><td></td><td>No</td><td rowspan="5"><a href="https://github.com/ADOdb/ADOdb">Github</a></td>
+<td>8.1+</td><td>5.21.4+</td><td></td><td>No</td><td rowspan="6"><a href="https://github.com/ADOdb/ADOdb">Github</a></td>
 </tr><tr>
-<td>8.0+</td><td>5.21.0+</td><td></td><td>No</td><td rowspan="5"><a href="https://github.com/ADOdb/ADOdb">Github</a></td>
+<td>8.0+</td><td>5.21.0+</td><td></td><td>No</td>
 </tr><tr>
 <td>7.2+</td><td>5.20.12+</td><td>5.20.13+</td><td>Yes</td>
 </tr><tr>
