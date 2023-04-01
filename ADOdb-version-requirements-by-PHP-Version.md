@@ -6,7 +6,7 @@
 </tr><tr>
 <td>8.0+</td><td>5.21.0+</td><td></td><td>No</td>
 </tr><tr>
-<td>7.2+</td><td>5.20.12+</td><td>5.20.13+</td><td>Yes</td>
+<td>7.2+</td><td>5.20.12+</td><td>5.20.13+ See <a href="https://github.com/NathanGibbs3/BASE/issues/158">Issue #158</a></td><td>Yes</td>
 </tr><tr>
 <td>7.0+</td><td>5.20.0+</td><td></td><td>Yes</td>
 </tr><tr>
