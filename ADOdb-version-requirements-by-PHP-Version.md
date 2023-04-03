@@ -2,9 +2,8 @@
 <tr>
 <th>PHP Version</th><th>Requires ADOdb Version</th><th>Recommended ADODB Version</th><th>Verified</th><th>Download from</th>
 </tr><tr>
-<td>8.1+</td><td>5.21.4+</td><td></td><td>No</td><td rowspan="6"><a href="https://github.com/ADOdb/ADOdb">Github</a></td>
+<td>8.0+</td><td>5.22.5+</td><td></td><td>No</td><td rowspan="6"><a href="https://github.com/ADOdb/ADOdb">Github</a></td>
 </tr><tr>
-<td>8.0+</td><td>5.21.0+</td><td></td><td>No</td>
 </tr><tr> 5x & 7.2+
 <td>7.2+</td><td>5.20.12+</td><td>5.20.13+**</td><td>Yes</td>
 </tr><tr>
@@ -22,7 +21,7 @@
 
 Notes:
  - *PHP 5.x support in ADOdb ended after [Version 5.21.4](https://github.com/ADOdb/ADOdb/releases/tag/v5.21.4)
- - **<a href="https://github.com/NathanGibbs3/BASE/issues/158">Issue #158</a> does not seem to effect PHP 7.0 - 7.1. Only PHP 5x & 7.2+
+ - **<a href="https://github.com/NathanGibbs3/BASE/issues/158">Issue #158</a>
 
 ***
 Current ADOdb development & code is on [GitHub](https://github.com/ADOdb/ADOdb)  
