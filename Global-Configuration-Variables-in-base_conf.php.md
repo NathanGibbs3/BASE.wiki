@@ -21,12 +21,12 @@ Variable | Default | Description | Status
 `$archive_host` | 'localhost' | Config Setting. - Archive DB connection parameter.  - Host on which the DB is stored. |
 `$archive_port` | '' | Config Setting. - Archive DB connection parameter. - Port on which to access the DB. |
 `$archive_user` | 'snort' | Config Setting. - Archive DB connection parameter.  - Login to the database with this user. |
-`$archive_password` | 'mypassword' |Config Setting. - Archive DB connection parameter.  - Password of the DB user. |
+`$archive_password` | 'mypassword' | Config Setting. - Archive DB connection parameter.  - Password of the DB user. |
 `$db_connect_method` | 1 | Feature Flag - Type of DB connection to use. -  `1` : use a persistent connection (`pconnect`). `2` : use a normal connection (`connect`).
-`$use_referential_integrity` | 0 | Feature Flag - Use referential integrity. `1 ` : use. `0` : ignore (not installed). BASE only supports referential integrity on PostgreSQL and MS-SQL Server. This functionality **MUST be added to the default DB first** by use of the associated `create_acid_tbls_?_extra.sql` script located in the `aql` directory. Referential integrity will greatly improve the speed of record deletion, but also slow record insertion.
-$action_email_smtp_host = 'smtp.example.com';
-$action_email_smtp_localhost = 'localhost';
-$action_email_smtp_auth = 1;
+`$use_referential_integrity` | 0 | Feature Flag - Use referential integrity. `1 ` : use. `0` : ignore (not installed). BASE only supports referential integrity on PostgreSQL and MS-SQL Server. This functionality **MUST be added to the default DB first** by use of the associated `create_acid_tbls_?_extra.sql` script located in the `sql` directory. Referential integrity will greatly improve the speed of record deletion, but also slow record insertion. | 
+`$action_email_smtp_host` | 'smtp.example.com'| Config Setting. - SMTP Email Alert action. - Which SMTP server to use.
+`$action_email_smtp_localhost` | 'localhost' | Config Setting. - SMTP Email Alert action. - What name to use for this server in the `SMTP HELO` statement. You will likely need to replace this with the name of the host running BASE when connecting to a remote mail server.
+`$action_email_smtp_auth` | 1 | Config Setting. - SMTP Email Alert action. - Whether or not to authenticate with the SMTP server. `0`: We **DO NOT **authenticate to the SMTP host. `1`: We **DO** authenticate ourselves to the SMTP host. |
 $action_email_smtp_user = 'username';
 $action_email_smtp_pw = 'password';
 $action_email_from = 'smtpuser@example.com';
