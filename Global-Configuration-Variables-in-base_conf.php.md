@@ -46,12 +46,12 @@ Variable | Default | Description | Status
 `$freq_num_alerts` | 5 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Most Frequent unique alerts/IPs/ports. |
 `$freq_num_uaddr` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Most Frequent unique alerts/IPs/ports. |
 `$freq_num_uports` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Most Frequent unique alerts/IPs/ports. |
-`$max_scroll_buttons` | 12 |  Feature Flag - UI Search. - Number of scroll buttons to use when displaying query results. |
-$debug_mode = 0;
-$debug_time_mode = 1;
-$html_no_cache = 1;
-$sql_trace_mode = 0;
-$sql_trace_file = '';
+`$max_scroll_buttons` | 12 | Feature Flag - UI Search. - Number of scroll buttons to use when displaying query results. |
+`$debug_mode` | 0 | Config Setting. - Diagnostics. - How much debugging information should be shown. `0` : no extra information. `1` : debugging information. `2` : extended debugging information. |
+`$debug_time_mode` | 1 | Config Setting. - Diagnostics. - Display timing information.
+`$html_no_cache` | 1 | Config Setting. - Client. - HTML no cache - whether a no-cache directive should be sent to the browser (should be = 1 for IE). |
+`$sql_trace_mode` | 0 | Config Setting. - Diagnostics. - Log SQL statements. |
+`$sql_trace_file` | '' | Config Setting. - Diagnostics. - File to log SQL traces. | 
 $refresh_stat_page = 1;
 $refresh_all_pages = 0;
 $stat_page_refresh_time = 180;
