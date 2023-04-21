@@ -52,11 +52,11 @@ Variable | Default | Description | Status
 `$html_no_cache` | 1 | Config Setting. - Client. - HTML no cache - whether a no-cache directive should be sent to the browser (should be = 1 for IE). |
 `$sql_trace_mode` | 0 | Config Setting. - Diagnostics. - Log SQL statements. |
 `$sql_trace_file` | '' | Config Setting. - Diagnostics. - File to log SQL traces. | 
-$refresh_stat_page = 1;
-$refresh_all_pages = 0;
-$stat_page_refresh_time = 180;
-$show_previous_alert = 0;
-$max_script_runtime = 180;
+`$refresh_stat_page` | 1 | Config Setting. - Client. - Should statistics pages trigger an HTTP refresh? 0: No, 1: Yes. |
+`$refresh_all_pages` | 0 | Config Setting. - Client. - Should all the pages trigger an HTTP refresh? 0: No, 1: Yes. |
+`$stat_page_refresh_time` | 180 | Config Setting. - Client. -  Page refresh interval (in seconds). |
+`$show_previous_alert` | 0 | Feature Flag - UI Time Stamp Display. - Display First/Previous/Last timestamps for alerts or just First/Last on the Unique Alert listing. |
+`$max_script_runtime` | 180 | Config Setting. - Server. - Maximum execution time (in seconds) of any particular page. This overrides the PHP configuration file variable `max_execution_time`. The script can run for a total of `$max_script_runtime` + `max_execution_time` seconds. |
 $ip_address_input = 2;
 $use_sig_list = 0;
 $resolve_IP = 0;
