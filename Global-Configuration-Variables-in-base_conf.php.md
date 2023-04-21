@@ -2,7 +2,7 @@
 Variable | Default | Description | Status
 -|-|-|-
 `$BASE_VERSION` | '1.4.5 (lilias)' | BASE Version / Release Name | DEPRECATED
-`$BASE_Language` | 'english' | UI Language - Set to the language you would like people to use while viewing your install of BASE. | [Issue #11](https://github.com/NathanGibbs3/BASE/issues/11)
+`$BASE_Language` | 'english' | Feature Flag - UI Language - Set to the language you would like people to use while viewing your install of BASE. | [Issue #11](https://github.com/NathanGibbs3/BASE/issues/11)
 `$Use_Auth_System` | 0 | Feature Flag - Authentication / Authorization System - Set the `$Use_Auth_System` variable to `1` if you would like to force users to authenticate to use the system.  Only turn this off if the system is not accessible to the public or the network at large.  i.e. a home user testing it out!| Partially Implemented
 `$BASE_display_sig_links` | 1 | Feature Flag - UI Display Signature Links. - Set to 0 to remove the links from the display of alerts. | 
 `$BASE_urlpath` | '' | Config Setting. - Set the `base_urlpath` to the url location that is the root of your BASE install. **This must be set for BASE to function!** _Do not include a trailing slash!_ Also put the preceding slash. e.g. Your URL is `http://127.0.0.1/base` set this to `/base`
@@ -27,26 +27,26 @@ Variable | Default | Description | Status
 `$action_email_smtp_host` | 'smtp.example.com'| Config Setting. - SMTP Email Alert action. - Which SMTP server to use.
 `$action_email_smtp_localhost` | 'localhost' | Config Setting. - SMTP Email Alert action. - What name to use for this server in the `SMTP HELO` statement. You will likely need to replace this with the name of the host running BASE when connecting to a remote mail server.
 `$action_email_smtp_auth` | 1 | Config Setting. - SMTP Email Alert action. - Whether or not to authenticate with the SMTP server. `0`: We **DO NOT **authenticate to the SMTP host. `1`: We **DO** authenticate ourselves to the SMTP host. |
-$action_email_smtp_user = 'username';
-$action_email_smtp_pw = 'password';
-$action_email_from = 'smtpuser@example.com';
-$action_email_subject = 'BASE Incident Report';
-$action_email_msg = '';
-$action_email_mode = 0;
-$base_style = 'base_style.css';
-$chart_bg_color_default     = array(255,255,255);
-$chart_lgrid_color_default  = array(205,205,205);
-$chart_bar_color_default    = array(190, 5, 5);
-$MAX_ROWS = 10;
-$show_rows = 48;
-$last_num_alerts = 15;
-$last_num_ualerts = 15;
-$last_num_uports = 15;
-$last_num_uaddr = 15;
-$freq_num_alerts = 5;
-$freq_num_uaddr = 15;
-$freq_num_uports = 15;
-$max_scroll_buttons = 12;
+`$action_email_smtp_user` | 'username' | Config Setting. - SMTP Email Alert action. - The user name to use when authenticating to the SMTP host. |
+`$action_email_smtp_pw` | 'password' | Config Setting. - SMTP Email Alert action. - The password to use when authenticating to the SMTP host. |
+`$action_email_from` | `'smtpuser@example.com'` | Config Setting. - SMTP Email Alert action. - Email address to use in the `FROM` field of the mail message **MUST be the same email address as used for the SMTP account.** |
+`$action_email_subject` | 'BASE Incident Report' | Config Setting. - SMTP Email Alert action. - Subject to use for the mail message. |
+`$action_email_msg` | '' | Config Setting. - SMTP Email Alert action. - Additional text to include in the body of the mail message. |
+`$action_email_mode` | 0 | Config Setting. - SMTP Email Alert action. - Specifies how the alert information should be enclosed. `0` : all emailed alerts should be in the body of the message. `1` : all emailed alerts should be enclosed in an attachment. |
+`$base_style` | 'base_style.css' | Feature Flag - UI Theme - Variable to start the ability to handle themes... | 
+`$chart_bg_color_default` | `array(255,255,255)` | Feature Flag - UI Charting - RGB Color Value. - Background color of chart. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$chart_lgrid_color_default` | `array(205,205,205)` | Feature Flag - UI Charting - RGB Color Value. - Grid line color of chart. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$chart_bar_color_default` | `array(190, 5, 5)` | Feature Flag - UI Charting - RGB Color Value. - Bar/line color of chart. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$MAX_ROWS` | 10 | Maximum number of rows per criteria element. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$show_rows` | 48 | Feature Flag - UI Search. - Number of rows to display for query results. |
+`$last_num_alerts` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Last _X_ # of alerts/unique alerts/ports/IP. |
+`$last_num_ualerts` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Last _X_ # of alerts/unique alerts/ports/IP. |
+`$last_num_uports` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Last _X_ # of alerts/unique alerts/ports/IP. |
+`$last_num_uaddr` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Last _X_ # of alerts/unique alerts/ports/IP. |
+`$freq_num_alerts` | 5 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Most Frequent unique alerts/IPs/ports. |
+`$freq_num_uaddr` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Most Frequent unique alerts/IPs/ports. |
+`$freq_num_uports` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Most Frequent unique alerts/IPs/ports. |
+`$max_scroll_buttons` | 12 |  Feature Flag - UI Search. - Number of scroll buttons to use when displaying query results. |
 $debug_mode = 0;
 $debug_time_mode = 1;
 $html_no_cache = 1;
