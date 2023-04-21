@@ -1,7 +1,7 @@
 # Global Configuration variables. - Set in `base_conf.php`
 Variable | Default | Description | Status
 -|-|-|-
-`$BASE_VERSION` | '1.4.5 (lilias)' | BASE Version / Release Name | DEPRECATED
+`$BASE_VERSION` | '1.4.5 (lilias)' | Config Setting. - Server. - BASE Version / Release Name | DEPRECATED
 `$BASE_Language` | 'english' | Feature Flag - UI Language - Set to the language you would like people to use while viewing your install of BASE. | [Issue #11](https://github.com/NathanGibbs3/BASE/issues/11)
 `$Use_Auth_System` | 0 | Feature Flag - Authentication / Authorization System - Set the `$Use_Auth_System` variable to `1` if you would like to force users to authenticate to use the system.  Only turn this off if the system is not accessible to the public or the network at large.  i.e. a home user testing it out!| Partially Implemented
 `$BASE_display_sig_links` | 1 | Feature Flag - UI Display Signature Links. - Set to 0 to remove the links from the display of alerts. | 
