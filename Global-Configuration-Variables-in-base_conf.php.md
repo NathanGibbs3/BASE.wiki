@@ -57,10 +57,10 @@ Variable | Default | Description | Status
 `$stat_page_refresh_time` | 180 | Config Setting. - Client. -  Page refresh interval (in seconds). |
 `$show_previous_alert` | 0 | Feature Flag - UI Time Stamp Display. - Display First/Previous/Last timestamps for alerts or just First/Last on the Unique Alert listing. |
 `$max_script_runtime` | 180 | Config Setting. - Server. - Maximum execution time (in seconds) of any particular page. This overrides the PHP configuration file variable `max_execution_time`. The script can run for a total of `$max_script_runtime` + `max_execution_time` seconds. |
-$ip_address_input = 2;
-$use_sig_list = 0;
-$resolve_IP = 0;
-$show_expanded_query = 0;     
+`$ip_address_input` | 2 | Feature Flag - UI IP Entry - How should the IP address criteria be entered in the Search screen? `1` : each octet is a separate field. `2` : entire address is as a single field. |
+`$use_sig_list` | 0 | Feature Flag - UI Signature Display. - Should a combo box with possible signatures be displayed on the search form. (Requires Javascript). `0` : disabled. `1` : show only non pre-processor signatures (e.g., ignore portscans). `2` : show all signatures. |
+`$resolve_IP` | 0 | Config Setting. - Server. - Resolve IP to FQDN (on certain queries?). `1` : yes. `0` : no. |
+`$show_expanded_query` | 0 | Feature Flag - UI Search. - Automatically expand the IP Criteria and Payload Criteria sections on the Search screen?. `1` : yes. `0` : no - you need to click on them to see them. |
 $show_summary_stats = 0;
 $dns_cache_lifetime = 20160;
 $whois_cache_lifetime = 40320;
