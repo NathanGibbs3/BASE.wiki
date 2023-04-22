@@ -66,12 +66,12 @@ Variable | Default | Description | Status
 `$whois_cache_lifetime` | 40320 | Config Setting. - Server. - Whois information cache lifetime (in minutes). |
 `$portscan_file` | '' | Config Setting. - Server. - Snort spp_portscan log file. |
 `$portscan_payload_in_signature` | '1' | Feature Flag - UI Display Portscan. - Show part of portscan payload in signature. |
-`$event_cache_auto_update` | 1 | Config Setting. - Server. - Event Cahce. - Should the event cache be verified and updated on every page load?  If set to `0`, the cache will have to be explicitly updated from the 'cache and status' page. Note: enabling this option could substantially slow down the page loading time when there are many uncached alerts. However, this is only a one-time penalty. `1` : yes. `0` : no. |
-`$maintain_history` | 1 | Config Setting. - Server. - Maintain hostory. - Maintain a history of the visited pages so that the 'Back' button can be used. Note: Enabling this option will cause the PHP-session to grow substantially after many pages have been viewed causing a slow down in page loading time. Periodically return to the main page to clear the history. `1` : yes. `0` : no. |
-$main_page_detail = 1;
-$avoid_counts = 0;
-$show_first_last_links = 0;
-$external_whois_link = 'http://www.dnsstuff.com/tools/whois.ch?ip=';
+`$event_cache_auto_update` | 1 | Config Setting. - Server. - Event Cache. - Should the event cache be verified and updated on every page load?  If set to `0`, the cache will have to be explicitly updated from the 'cache and status' page. Note: enabling this option could substantially slow down the page loading time when there are many uncached alerts. However, this is only a one-time penalty. `1` : yes. `0` : no. |
+`$maintain_history` | 1 | Config Setting. - Server. - Maintain history. - Maintain a history of the visited pages so that the 'Back' button can be used. Note: Enabling this option will cause the PHP-session to grow substantially after many pages have been viewed causing a slow down in page loading time. Periodically return to the main page to clear the history. `1` : yes. `0` : no. |
+`$main_page_detail` | 1 | Feature Flag - UI Display Main Page. - Level of detail to display on the main page. The presence of summary statistics will slow page loading time. `1` : show both the links and summary statistics. `0` : show only the links and a count of the number of alerts. |
+`$avoid_counts` | 0 | Config Setting. - Server. - Avoid Counts. - Avoid `count(*)` SQL whenever possible. Note: On some databases (e.g., postgres) this can greatly increase performance if you have a large number of events. On other databases (e.g., mysql) this will have little to no effect. Enabling this option will prevent the number of events in the database from being shown on the main screen and will remove the percentages associated with the number of events on the alert screen. |
+`$show_first_last_links` | 0 | Feature Flag - UI Search. - Show links to first/last/previous event on alert screen. Note: Enabling this can slow down loading of the alert screen on large databases. |
+`$external_whois_link` | `'http://www.dnsstuff.com/tools/whois.ch?ip='` | Feature Flag - UI Display External Links. External Whois Query Link. |
 $arin_ip  = "199.212.0.46";
 $apnic_ip = "23.239.6.76";
 $ripe_ip  = "193.0.6.135";
