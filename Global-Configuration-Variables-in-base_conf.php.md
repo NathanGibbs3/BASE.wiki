@@ -61,13 +61,13 @@ Variable | Default | Description | Status
 `$use_sig_list` | 0 | Feature Flag - UI Signature Display. - Should a combo box with possible signatures be displayed on the search form. (Requires Javascript). `0` : disabled. `1` : show only non pre-processor signatures (e.g., ignore portscans). `2` : show all signatures. |
 `$resolve_IP` | 0 | Config Setting. - Server. - Resolve IP to FQDN (on certain queries?). `1` : yes. `0` : no. |
 `$show_expanded_query` | 0 | Feature Flag - UI Search. - Automatically expand the IP Criteria and Payload Criteria sections on the Search screen?. `1` : yes. `0` : no - you need to click on them to see them. |
-$show_summary_stats = 0;
-$dns_cache_lifetime = 20160;
-$whois_cache_lifetime = 40320;
-$portscan_file = '';
-$portscan_payload_in_signature = '1';
-$event_cache_auto_update = 1;
-$maintain_history = 1;
+`$show_summary_stats` | 0 | Config Setting. - Server. - Should summary stats be calculated on every Query Results page? Enabling this option will slow page loading time. |
+`$dns_cache_lifetime` | 20160 | Config Setting. - Server. - DNS cache lifetime (in minutes). |
+`$whois_cache_lifetime` | 40320 | Config Setting. - Server. - Whois information cache lifetime (in minutes). |
+`$portscan_file` | '' | Config Setting. - Server. - Snort spp_portscan log file. |
+`$portscan_payload_in_signature` | '1' | Feature Flag - UI Display Portscan. - Show part of portscan payload in signature. |
+`$event_cache_auto_update` | 1 | Config Setting. - Server. - Event Cahce. - Should the event cache be verified and updated on every page load?  If set to `0`, the cache will have to be explicitly updated from the 'cache and status' page. Note: enabling this option could substantially slow down the page loading time when there are many uncached alerts. However, this is only a one-time penalty. `1` : yes. `0` : no. |
+`$maintain_history` | 1 | Config Setting. - Server. - Maintain hostory. - Maintain a history of the visited pages so that the 'Back' button can be used. Note: Enabling this option will cause the PHP-session to grow substantially after many pages have been viewed causing a slow down in page loading time. Periodically return to the main page to clear the history. `1` : yes. `0` : no. |
 $main_page_detail = 1;
 $avoid_counts = 0;
 $show_first_last_links = 0;
