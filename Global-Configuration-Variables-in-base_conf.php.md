@@ -37,7 +37,7 @@ Variable | Default | Description | Status
 `$chart_bg_color_default` | `array(255,255,255)` | Feature Flag - UI Charting - RGB Color Value. - Background color of chart. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
 `$chart_lgrid_color_default` | `array(205,205,205)` | Feature Flag - UI Charting - RGB Color Value. - Grid line color of chart. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
 `$chart_bar_color_default` | `array(190, 5, 5)` | Feature Flag - UI Charting - RGB Color Value. - Bar/line color of chart. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
-`$MAX_ROWS` | 10 | Maximum number of rows per criteria element. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$MAX_ROWS` | 10 | Config Setting. -Server. - Maximum number of rows per criteria element. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
 `$show_rows` | 48 | Feature Flag - UI Search. - Number of rows to display for query results. |
 `$last_num_alerts` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Last _X_ # of alerts/unique alerts/ports/IP. |
 `$last_num_ualerts` | 15 | Feature Flag - UI Stats. - Number of items to return during a snapshot. Last _X_ # of alerts/unique alerts/ports/IP. |
@@ -72,12 +72,12 @@ Variable | Default | Description | Status
 `$avoid_counts` | 0 | Config Setting. - Server. - Avoid Counts. - Avoid `count(*)` SQL whenever possible. Note: On some databases (e.g., postgres) this can greatly increase performance if you have a large number of events. On other databases (e.g., mysql) this will have little to no effect. Enabling this option will prevent the number of events in the database from being shown on the main screen and will remove the percentages associated with the number of events on the alert screen. |
 `$show_first_last_links` | 0 | Feature Flag - UI Search. - Show links to first/last/previous event on alert screen. Note: Enabling this can slow down loading of the alert screen on large databases. |
 `$external_whois_link` | `'http://www.dnsstuff.com/tools/whois.ch?ip='` | Feature Flag - UI Display External Links. External Whois Query Link. |
-$arin_ip  = "199.212.0.46";
-$apnic_ip = "23.239.6.76";
-$ripe_ip  = "193.0.6.135";
-$jnic_ip  = "192.41.192.40";
-$afrinic_ip = "196.216.2.21";
-$lacnic_ip = "200.3.14.10";
+`$arin_ip` | "199.212.0.46" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
+`$apnic_ip`| "23.239.6.76" |  Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
+`$ripe_ip` | "193.0.6.135" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
+`$jnic_ip` | "192.41.192.40" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
+`$afrinic_ip` | "196.216.2.21" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
+`$lacnic_ip` | "200.3.14.10" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
 $external_dns_link = 'http://www.dnsstuff.com/tools/ptr.ch?ip=';
 $external_all_link = 'http://www.whois.sc/';
 $external_port_link = array(
