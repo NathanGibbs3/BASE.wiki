@@ -1,12 +1,16 @@
 # Global Configuration variables. - Set in `base_conf.php`
+## Client Side UI
 Variable | Default | Description | Status
 -|-|-|-
-`$BASE_VERSION` | '1.4.5 (lilias)' | Config Setting. - Server. - BASE Version / Release Name | DEPRECATED
-`$BASE_Language` | 'english' | Feature Flag - UI Language - Set to the language you would like people to use while viewing your install of BASE. | [Issue #11](https://github.com/NathanGibbs3/BASE/issues/11)
+`$BASE_VERSION` | '1.4.5 (lilias)' | Config Setting. - UI Display. - BASE Version / Release Name | DEPRECATED
+`$BASE_Language` | 'english' | Config Setting. Server. - UI Language - Set to the language you would like people to use while viewing your install of BASE. | [Issue #11](https://github.com/NathanGibbs3/BASE/issues/11)
+`$BASE_display_sig_links` | 1 | Feature Flag - UI Display. - Signature Links. - Set to 0 to remove the links from the display of alerts. | 
+`$BASE_installID` | '' | Config Setting. Server. - UI Display. - Unique BASE ID.  The below variable, if set, will append its value to the title bar of the browser.  This is for people who manage multiple installs of BASE and want a simple way to differentiate them on the task bar.
+## Other
+Variable | Default | Description | Status
+-|-|-|-
 `$Use_Auth_System` | 0 | Feature Flag - Authentication / Authorization System - Set the `$Use_Auth_System` variable to `1` if you would like to force users to authenticate to use the system.  Only turn this off if the system is not accessible to the public or the network at large.  i.e. a home user testing it out!| Partially Implemented
-`$BASE_display_sig_links` | 1 | Feature Flag - UI Display Signature Links. - Set to 0 to remove the links from the display of alerts. | 
 `$BASE_urlpath` | '' | Config Setting. - Set the `base_urlpath` to the url location that is the root of your BASE install. **This must be set for BASE to function!** _Do not include a trailing slash!_ Also put the preceding slash. e.g. Your URL is `http://127.0.0.1/base` set this to `/base`
-`$BASE_installID` | '' | Config Setting. - Unique BASE ID.  The below variable, if set, will append its value to the title bar of the browser.  This is for people who manage multiple installs of BASE and want a simple way to differentiate them on the task bar.
 `$sessionName = str_replace(' ', '_', $BASE_installID . session_name());` | N/A | BASE execution logic that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
 `$base_custom_footer` | '' | Config Setting. - Name of custom footer file. - If set, BASE will try to include the specified file as a custom footer to the main page.  The custom footer file **must**: Be located in the `/custom` directory. End with an `.html` or `.htm` extension. Not be owned by root. Be readable. A sample custom footer file is in the `contrib` directory. |
 `$DBlib_path` | '' | Config Setting. - Path to the DB abstraction library. - **DO NOT** include a trailing backslash after the directory. e.g. `$DBlib_path = '/tmp'` OK![OK](https://github.com/NathanGibbs3/BASE/blob/master/images/greencheck.gif) `$DBlib_path = '/tmp/'` OK![OK](https://github.com/NathanGibbs3/BASE/blob/master/images/greencheck.gif) `$DBlib_path = 'c:\tmp'` OK![OK](https://github.com/NathanGibbs3/BASE/blob/master/images/greencheck.gif) `$DBlib_path = 'c:\tmp\'` WRONG![Wrong](https://github.com/NathanGibbs3/BASE/blob/master/images/redcheck.gif) |
