@@ -80,8 +80,8 @@ Variable | Default | Description | Status
 `$lacnic_ip` | "200.3.14.10" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
 `$external_dns_link` | `'http://www.dnsstuff.com/tools/ptr.ch?ip='` | Feature Flag - UI Display External Links. External DNS Recon Link. |
 `$external_all_link` | `'http://www.whois.sc/'` | Feature Flag - UI Display External Links. External General Recon Link. |
-`$external_port_link` | keyed aray of external port recon links. | Feature Flag - UI Display External Links. External Port Recon Links |
-$external_sig_link = array('bugtraq'   => array('http://www.securityfocus.com/bid/', ''),
+`$external_port_link` | Keyed array of external port recon links. | Feature Flag - UI Display External Links. External Port Recon Links |
+`$external_sig_link` | Keyed array of external signature recon links. | Feature Flag - UI Display External Links. External Signature Recon Links |
 $use_user_session = 0;
 $user_session_path = '';
 $user_session_function = '';
