@@ -71,16 +71,16 @@ Variable | Default | Description | Status
 `$main_page_detail` | 1 | Feature Flag - UI Display Main Page. - Level of detail to display on the main page. The presence of summary statistics will slow page loading time. `1` : show both the links and summary statistics. `0` : show only the links and a count of the number of alerts. |
 `$avoid_counts` | 0 | Config Setting. - Server. - Avoid Counts. - Avoid `count(*)` SQL whenever possible. Note: On some databases (e.g., postgres) this can greatly increase performance if you have a large number of events. On other databases (e.g., mysql) this will have little to no effect. Enabling this option will prevent the number of events in the database from being shown on the main screen and will remove the percentages associated with the number of events on the alert screen. |
 `$show_first_last_links` | 0 | Feature Flag - UI Search. - Show links to first/last/previous event on alert screen. Note: Enabling this can slow down loading of the alert screen on large databases. |
-`$external_whois_link` | `'http://www.dnsstuff.com/tools/whois.ch?ip='` | Feature Flag - UI Display External Links. External Whois Query Link. |
+`$external_whois_link` | `'http://www.dnsstuff.com/tools/whois.ch?ip='` | Feature Flag - UI Display External Links. External Whois Recon Link. |
 `$arin_ip` | "199.212.0.46" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
 `$apnic_ip`| "23.239.6.76" |  Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
 `$ripe_ip` | "193.0.6.135" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
 `$jnic_ip` | "192.41.192.40" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
 `$afrinic_ip` | "196.216.2.21" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
 `$lacnic_ip` | "200.3.14.10" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
-$external_dns_link = 'http://www.dnsstuff.com/tools/ptr.ch?ip=';
-$external_all_link = 'http://www.whois.sc/';
-$external_port_link = array(
+`$external_dns_link` | `'http://www.dnsstuff.com/tools/ptr.ch?ip='` | Feature Flag - UI Display External Links. External DNS Recon Link. |
+`$external_all_link` | `'http://www.whois.sc/'` | Feature Flag - UI Display External Links. External General Recon Link. |
+`$external_port_link` | keyed aray of external port recon links. | Feature Flag - UI Display External Links. External Port Recon Links |
 $external_sig_link = array('bugtraq'   => array('http://www.securityfocus.com/bid/', ''),
 $use_user_session = 0;
 $user_session_path = '';
