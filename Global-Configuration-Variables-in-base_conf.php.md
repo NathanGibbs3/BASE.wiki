@@ -5,8 +5,8 @@ Variable | Default | Description | Status
 `$BASE_VERSION` | '1.4.5 (lilias)' | Config Setting - UI Display. - BASE Version / Release Name | DEPRECATED
 `$BASE_Language` | 'english' | Config Setting Server - UI Language - Set to the language you would like people to use while viewing your install of BASE. | [Issue #11](https://github.com/NathanGibbs3/BASE/issues/11)
 `$BASE_display_sig_links` | 1 | Feature Flag - UI Display. - Signature Links. - Set to 0 to remove the links from the display of alerts. | 
-`$BASE_installID` | '' | Config Setting Server - UI Display. - Unique BASE ID.  The below variable, if set, will append its value to the title bar of the browser.  This is for people who manage multiple installs of BASE and want a simple way to differentiate them on the task bar.
-`$base_custom_footer` | '' | Config Setting Server - UI Display. - Name of custom footer file. If set, BASE will try to include the specified file as a custom footer to the main page. The custom footer file **must**: Be located in the `/custom` directory. End with an `.html` or `.htm` extension. Not be owned by root. Be readable. A sample custom footer file is in the `contrib` directory. |
+`$BASE_installID` | '' | Feature Value - UI Display. - Unique BASE ID.  The below variable, if set, will append its value to the title bar of the browser.  This is for people who manage multiple installs of BASE and want a simple way to differentiate them on the task bar.
+`$base_custom_footer` | '' | Feature Value - UI Display. - Name of custom footer file. If set, BASE will try to include the specified file as a custom footer to the main page. The custom footer file **must**: Be located in the `/custom` directory. End with an `.html` or `.htm` extension. Not be owned by root. Be readable. A sample custom footer file is in the `contrib` directory. |
 ## Other
 Variable | Default | Description | Status
 -|-|-|-
