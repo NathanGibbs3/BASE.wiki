@@ -82,10 +82,12 @@ Variable | Default | Description | Status
 `$external_all_link` | `'http://www.whois.sc/'` | Feature Flag - UI Display External Links. External General Recon Link. |
 `$external_port_link` | Keyed array of external port recon links. | Feature Flag - UI Display External Links. External Port Recon Links |
 `$external_sig_link` | Keyed array of external signature recon links. | Feature Flag - UI Display External Links. External Signature Recon Links |
-$use_user_session = 0;
-$user_session_path = '';
-$user_session_function = '';
-$colored_alerts = 0;
-$priority_colors = array ('FF0000','FFFF00','FF9900','999999','FFFFFF','006600');
-$graph_font_name = "DejaVuSans";
-$BASE_path = dirname(__FILE__);
+`$use_user_session` | 0 | Config Setting. - Server. - Session Handling. - Sets whether user PHP session can be used (configured with the `session.save_handler` variable in `php.ini`). `0` : no. `1` : yes (assuming that `'user_session_path'` and `'user_session_function'` are configured correctly). |
+`$user_session_path` | '' | Config Setting. - Server. - Session Handling. - File to include that implements the custom PHP session handler. |
+`$user_session_function` | '' | Config Setting. - Server. - Session Handling. - Function to invoke in the custom session implementation that will register the session handler functions. |
+`$colored_alerts` | 0 | Feature Flag - UI Display. - This option is used to set if BASE will use colored results based on the priority of alerts and/or classifications. `0` : no. `1` : yes. |
+`$priority_colors` = Array of 6 Hex RGB color values representing classification priorities. |  Feature Flag - UI Display. - BASE internal that **should not** be in the config file. |
+`$graph_font_name` | "DejaVuSans" | Config Setting. - UI Charting - Font name for the BASE charts. |
+`$Geo_IPfree_file_ascii` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 1. |
+`$IP2CC` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 2. |
+`$BASE_path` | `dirname(__FILE__)` |BASE execution logic that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
