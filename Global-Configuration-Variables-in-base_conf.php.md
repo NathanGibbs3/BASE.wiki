@@ -94,4 +94,4 @@ Variable | Default | Description | Status
 `$graph_font_name` | "DejaVuSans" | Config Setting. - UI Charting - Font name for the BASE charts. |
 `$Geo_IPfree_file_ascii` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 1. |
 `$IP2CC` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 2. |
-`$BASE_path` | `dirname(__FILE__)` |BASE execution logic that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$BASE_path` | `dirname(__FILE__)` |BASE execution logic that **should not** be in the config file. | DEPRECATED [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
