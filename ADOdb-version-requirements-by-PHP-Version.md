@@ -1,6 +1,6 @@
 <table>
 <tr>
-<th>PHP Version</th><th>Requires ADOdb Version</th><th>Recommended / Max ADODB Version</th><th>Verified</th><th>Download from</th>
+<th>PHP Version</th><th>Requires ADOdb Version</th><th>Max / Recommended ADODB Version</th><th>Verified</th><th>Download from</th>
 </tr><tr>
 <td>8.0+</td><td>5.22.5+</td><td></td><td>No</td><td rowspan="7"><a href="https://github.com/ADOdb/ADOdb">Github</a></td>
 </tr><tr>
@@ -11,7 +11,7 @@
 </tr><tr>
 <td>5.5+</td><td>5.10+*</td><td></td><td>Yes</td>
 </tr><tr>
-<td>5.3+</td><td>5.10+*</td><td>5.21.2</td><td>Yes</td>
+<td>5.3+</td><td>5.10+*</td><td>Max. 5.21.2</td><td>Yes</td>
 </tr><tr>
 <td rowspan="2">5.2x</td><td>Current 5.01beta+*</td><td></td><td>Yes</td>
 </tr><tr>
