@@ -76,12 +76,12 @@ Variable | Default | Description | Status
 `$avoid_counts` | 0 | Config Setting. - Server. - Avoid Counts. - Avoid `count(*)` SQL whenever possible. Note: On some databases (e.g., postgres) this can greatly increase performance if you have a large number of events. On other databases (e.g., mysql) this will have little to no effect. Enabling this option will prevent the number of events in the database from being shown on the main screen and will remove the percentages associated with the number of events on the alert screen. |
 `$show_first_last_links` | 0 | Feature Flag - UI Search. - Show links to first/last/previous event on alert screen. Note: Enabling this can slow down loading of the alert screen on large databases. |
 `$external_whois_link` | `'http://www.dnsstuff.com/tools/whois.ch?ip='` | Feature Flag - UI Display External Links. External Whois Recon Link. |
-`$arin_ip` | "199.212.0.46" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
-`$apnic_ip`| "23.239.6.76" |  Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
-`$ripe_ip` | "193.0.6.135" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
-`$jnic_ip` | "192.41.192.40" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
-`$afrinic_ip` | "196.216.2.21" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
-`$lacnic_ip` | "200.3.14.10" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. |
+`$arin_ip` | "199.212.0.46" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$apnic_ip`| "23.239.6.76" |  Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$ripe_ip` | "193.0.6.135" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$jnic_ip` | "192.41.192.40" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$afrinic_ip` | "196.216.2.21" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$lacnic_ip` | "200.3.14.10" | Config Setting. - Server. - RIR IP Address. BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
 `$external_dns_link` | `'http://www.dnsstuff.com/tools/ptr.ch?ip='` | Feature Flag - UI Display External Links. External DNS Recon Link. |
 `$external_all_link` | `'http://www.whois.sc/'` | Feature Flag - UI Display External Links. External General Recon Link. |
 `$external_port_link` | Keyed array of external port recon links. | Feature Flag - UI Display External Links. External Port Recon Links |
@@ -90,7 +90,7 @@ Variable | Default | Description | Status
 `$user_session_path` | '' | Config Setting. - Server. - Session Handling. - File to include that implements the custom PHP session handler. |
 `$user_session_function` | '' | Config Setting. - Server. - Session Handling. - Function to invoke in the custom session implementation that will register the session handler functions. |
 `$colored_alerts` | 0 | Feature Flag - UI Display. - This option is used to set if BASE will use colored results based on the priority of alerts and/or classifications. `0` : no. `1` : yes. |
-`$priority_colors` = Array of 6 Hex RGB color values representing classification priorities. |  Feature Flag - UI Display. - BASE internal that **should not** be in the config file. |
+`$priority_colors` = Array of 6 Hex RGB color values representing classification priorities. |  Feature Flag - UI Display. - BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
 `$graph_font_name` | "DejaVuSans" | Config Setting. - UI Charting - Font name for the BASE charts. |
 `$Geo_IPfree_file_ascii` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 1. |
 `$IP2CC` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 2. |
