@@ -90,7 +90,7 @@ Variable | Default | Description | Status
 `$user_session_path` | '' | Config Setting. - Server. - Session Handling. - File to include that implements the custom PHP session handler. |
 `$user_session_function` | '' | Config Setting. - Server. - Session Handling. - Function to invoke in the custom session implementation that will register the session handler functions. |
 `$colored_alerts` | 0 | Feature Flag - UI Display. - This option is used to set if BASE will use colored results based on the priority of alerts and/or classifications. `0` : no. `1` : yes. |
-`$priority_colors` = Array of 6 Hex RGB color values representing classification priorities. |  Feature Flag - UI Display. - BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
+`$priority_colors` | Array of 6 Hex RGB color values representing classification priorities. |  Feature Flag - UI Display. - BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
 `$graph_font_name` | "DejaVuSans" | Config Setting. - UI Charting - Font name for the BASE charts. |
 `$Geo_IPfree_file_ascii` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 1. |
 `$IP2CC` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 2. |
