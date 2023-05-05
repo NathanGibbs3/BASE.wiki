@@ -9,7 +9,7 @@
 </tr><tr>
 <td>7.0+</td><td>5.20.0+</td><td></td><td>Yes</td>
 </tr><tr>
-<td>5.5+</td><td>5.10+*</td><td></td><td>Yes</td>
+<td>5.5+</td><td>5.10+*</td><td>Max. 5.21.4</td><td>Yes</td>
 </tr><tr>
 <td>5.3+</td><td>5.10+*</td><td>Max. 5.21.2</td><td>Yes</td>
 </tr><tr>
