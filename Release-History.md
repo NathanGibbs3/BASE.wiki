@@ -113,12 +113,16 @@
 <td>0.9.7 (Initial Release)</td><td>2004-09-01</td>
 </tr>
 <tr>
+<td>0.0.2 (zomda)</td><td>2023-05-12</td>
+<td>Reserved: Development builds - "BASE of the living dead, zombie apocalypse edition." [#196](https://github.com/NathanGibbs3/BASE/issues/196) https://youtu.be/8tmzjaN2DWc</td>
+<td rowspan="3">Nathan Gibbs</td>
+</tr>
+<tr>
 <td>0.0.1 (Jayme)</td><td>2023-04-17</td>
-<td>Reserved for Development builds</td>
-<td rowspan="2">Nathan Gibbs</td>
+<td>Reserved: Development builds - General</td>
 </tr>
 <tr>
 <td>0.0.0 (Joette)</td><td>2019-06-02</td>
-<td>Reserved for PHPUnit Testing</td>
+<td>Reserved: PHPUnit Testing</td>
 </tr>
 </table>
