@@ -13,4 +13,8 @@
 - Iconography.
   - Size: 96x96 pixels.
   - File format: png
+  - File Names: `base_icon_$set_$desc.png`
+    - `$set`: Integer denoting Icon set.
+    - `$desc`: String denoting icon purpose / functional description.
+    - Example: `base_icon_3_barbecue.png`, is part of icon set 3 and may indicate the barbecue action in the app.
   - Background: transparent.
