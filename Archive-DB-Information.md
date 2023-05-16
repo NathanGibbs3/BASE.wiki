@@ -2,7 +2,7 @@
 
 Alerts can be archived by following these steps:
 1. In preparation to archive alerts, a separate database must be created.
-   1. This archive database must be the same schema version as the one from which alerts will be copied.
+   1. This archive database must be the same [schema version](https://github.com/NathanGibbs3/BASE/wiki/Dev.-Ref.---Snort-Versions-and-DB-schema-Versions) as the one from which alerts will be copied.
    1. Use the appropriate create_mysql/create_postgresql script from the Snort or Barnyard2 distribution.
 1. In the BASE configuration file `base_conf.php`.
    1. Update the following to reference the Archive DB.
