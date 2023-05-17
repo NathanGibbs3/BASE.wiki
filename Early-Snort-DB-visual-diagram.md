@@ -444,5 +444,6 @@ Snort (and other devices) log to database with the following schema:
 
 
 </PRE>
+
 ---
 Pulled from: https://www.andrew.cmu.edu/user/rdanyliw/snort/acid_db_er_v102.html
