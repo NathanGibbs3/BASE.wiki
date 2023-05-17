@@ -1,5 +1,5 @@
 Snort Version | DB Support | Schema Version | Notes
--|-|-
+-|-|-|-
 2.9.2.2 | Yes | 107 | Added `sig_gid` field to the `signature` table.
 2.6.0.1 | Yes | 107
 1.9 | Yes | 106
