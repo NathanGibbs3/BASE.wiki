@@ -18,9 +18,13 @@
     - `$set`: Integer denoting Icon set.
     - `$desc`: String denoting icon purpose / functional description.
     - Example: `base_icon_3_barbecue.png`, is part of icon set 3 and may indicate the barbecue action in the app.:smile:
+    - Currently defined Icon Sets: `$set`
+      - 0: Default BASE Icon Set.
     - Currently defined descriptions: `$desc`
       - Delete: `delete` - Indicates a deletion action.
       - Edit: `edit` - Indicates an editing action.
       - Exclamation: `exclamation` - Indicates something the user should be aware of.
       - No: `no` - Indicates the absence of something, a disable action, or action cancellation.
       - Yes: `yes` - Indicates the presence of something, an enable action, or action confirmation.
+      - Search: `search` - Indicates a search action.
+      - Graph: `graph` - Indicates a charting or graphing action.
