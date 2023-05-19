@@ -28,3 +28,4 @@
       - Yes: `yes` - Indicates the presence of something, an enable action, or action confirmation.
       - Search: `search` - Indicates a search action.
       - Graph: `graph` - Indicates a charting or graphing action.
+      - Tools: `tool` - Indicates an option to repair something.
