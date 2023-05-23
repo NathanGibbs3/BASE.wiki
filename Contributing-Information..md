@@ -2,7 +2,7 @@
 ***
 - Code.
   - See our [Contributing guide](https://github.com/NathanGibbs3/BASE/blob/master/docs/contributing.md).
-    - Tabs not spaces.
+  - Tabs not spaces.
   - Remember, BASE is designed to support PHP from 4.0.4 to present.
     - Code with compatibility in mind.
   - PHPUnit tests where possible.
