@@ -113,13 +113,9 @@
 <td>0.9.7 (Initial Release)</td><td>2004-09-01</td>
 </tr>
 <tr>
-<td>0.0.2 (zomda)</td><td>2023-05-12</td>
-<td>Reserved: Development builds - <a href='https://youtu.be/8tmzjaN2DWc'>BASE of the living dead, zombie apocalypse edition.</a> <a href='https://github.com/NathanGibbs3/BASE/issues/196'>#196</a></td>
-<td rowspan="3">Nathan Gibbs</td>
-</tr>
-<tr>
 <td>0.0.1 (Jayme)</td><td>2023-04-17</td>
 <td>Reserved: Development builds - General</td>
+<td rowspan="2">Nathan Gibbs</td>
 </tr>
 <tr>
 <td>0.0.0 (Joette)</td><td>2019-06-02</td>
