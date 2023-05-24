@@ -114,7 +114,7 @@
 </tr>
 <tr>
 <td>0.0.1 (Jayme)</td><td>2023-04-17</td>
-<td>Reserved: Development builds - General</td>
+<td>Reserved: Development builds</td>
 <td rowspan="2">Nathan Gibbs</td>
 </tr>
 <tr>
