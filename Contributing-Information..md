@@ -26,3 +26,6 @@
       - Search: `search` - Indicates a search action.
       - Graph: `graph` - Indicates a charting or graphing action.
       - Tools: `tool` - Indicates an option to repair something.
+      - Auth: `auth` - Indicates Authentication System information or action.
+      - User: `user` - Indicates User account specific information, input, or action.
+      - Password: `password` - Indicates User credentials specific information, input, or action.
