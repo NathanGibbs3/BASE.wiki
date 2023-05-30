@@ -1,5 +1,7 @@
 # ACID: Database (v100-103) ER diagram
 ---
+![ACID: Database (v100-103) ER diagram](https://github.com/NathanGibbs3/BASE/blob/master/docs/legacy/db_schema_v102.jpg)
+
 Snort (and other devices) log to database with the following schema:
 
 <P>
