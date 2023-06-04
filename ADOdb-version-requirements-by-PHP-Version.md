@@ -2,23 +2,23 @@
 <tr>
 <th>PHP Version</th><th>Min. Required ADOdb Version</th><th>Max. / Recommended ADODB Version</th><th>Verified</th><th>Download from</th>
 </tr><tr>
-<td>8.0+</td><td>5.22.5+</td><td></td><td>Yes</td><td rowspan="6"><a href="https://github.com/ADOdb/ADOdb">Github</a></td>
+<td>8.0+</td><td>5.22.5+</td><td></td><td rowspan="6">Yes</td><td rowspan="6"><a href="https://github.com/ADOdb/ADOdb">Github</a></td>
 </tr><tr>
-<td>7.2+</td><td>5.20.12+</td><td></td><td>Yes</td>
+<td>7.2+</td><td>5.20.12+</td><td></td>
 </tr><tr>
-<td>7.0+</td><td>5.20.0+</td><td></td><td>Yes</td>
+<td>7.0+</td><td>5.20.0+</td><td></td>
 </tr><tr>
-<td>5.5+</td><td>5.10+*</td><td>Max. 5.21.4</td><td>Yes</td>
+<td>5.5+</td><td>5.10+*</td><td>Max. 5.21.4</td>
 </tr><tr>
-<td>5.3+</td><td>5.10+*</td><td>Max. 5.21.2</td><td>Yes</td>
+<td>5.3+</td><td>5.10+*</td><td>Max. 5.21.2</td>
 </tr><tr>
-<td rowspan="2">5.2x</td><td>Current 5.01beta+*</td><td></td><td>Yes</td>
+<td rowspan="2">5.2x</td><td>Current 5.01beta+*</td><td></td>
 </tr><tr>
-<td>Legacy 4.94+</td></td><td><td>No</td><td rowspan="3"><a href="https://sourceforge.net/projects/adodb">SourceForge</a></td>
+<td>Legacy 4.94+</td><td></td><td rowspan="3">No</td><td rowspan="3"><a href="https://sourceforge.net/projects/adodb">SourceForge</a></td>
 </tr><tr>
-<td rowspan="2">Earlier Versions</td><td>4.80+ or 4.90+ via BASE documentation</td><td></td><td>No</td>
+<td rowspan="2">Earlier Versions</td><td>4.80+ or 4.90+ via BASE documentation</td>
 </tr><tr>
-<td>1.2+ via ACID documentation</td><td></td><td>No</td>
+<td>1.2+ via ACID documentation</td><td></td>
 </tr>
 </table>
 
