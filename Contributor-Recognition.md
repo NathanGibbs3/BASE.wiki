@@ -1,4 +1,4 @@
-# Thank You to our Project Contributors!:smile:
+# Thank You to our Project Contributors! 
 Name | Contributed
 -|-
 [@FalcoGer](https://github.com/FalcoGer)|[UI Bug Report](https://github.com/NathanGibbs3/BASE/issues/57)
