@@ -92,6 +92,6 @@ Variable | Default | Description | Status
 `$colored_alerts` | 0 | Feature Flag - UI Display. - This option is used to set if BASE will use colored results based on the priority of alerts and/or classifications. `0` : no. `1` : yes. |
 `$priority_colors` | Array of 6 Hex RGB color values representing classification priorities. |  Feature Flag - UI Display. - BASE internal that **should not** be in the config file. | [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
 `$graph_font_name` | "DejaVuSans" | Config Setting. - UI Charting - Font name for the BASE charts. |
-`$Geo_IPfree_file_ascii` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 1. |
-`$IP2CC` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 2. |
+`$Geo_IPfree_file_ascii` | "/var/www/html/ips-ascii.txt" | Config Setting. - Server. - GEOIP Mapping Method 1. If you have installed the perl module Geo::IPfree |
+`$IP2CC` | "/usr/bin/ip2cc" | Config Setting. - Server. - GEOIP Mapping Method 2. If you have installed the perl module IP::Country |
 `$BASE_path` | `dirname(__FILE__)` |BASE execution logic that **should not** be in the config file. | DEPRECATED [Issue #66](https://github.com/NathanGibbs3/BASE/issues/66)
